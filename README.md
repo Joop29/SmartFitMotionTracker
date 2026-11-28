@@ -24,12 +24,6 @@ Kotlin · Jetpack Compose · Firebase Authentication · Cloud Firestore · Andro
 | Anurag Reddy | [@AnuragReddy007](https://github.com/AnuragReddy007) |
 | Jeff Su | [@Joop29](https://github.com/Joop29) |
 
-## My contributions (Jeff Su)
-
-<!-- TODO: describe what you built, e.g. screens, features, debugging work. -->
-- Added proper error messages and loading states across the application
-- _More to come_
-
 ## Running the app
 
 1. Open the project in Android Studio.
