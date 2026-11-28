@@ -3,10 +3,6 @@
 An Android fitness app that records movement and walks and shows fitness information, built with
 Kotlin, Jetpack Compose, Firebase Authentication, Cloud Firestore and modern Android architecture.
 
-> **Team project.** This is a copy of the original group repository,
-> [sin12559/SmartFitMotionTracker](https://github.com/sin12559/SmartFitMotionTracker), with full commit
-> history kept so every contributor's work stays credited.
-
 ## Features
 
 - Sign-in with Firebase Authentication
